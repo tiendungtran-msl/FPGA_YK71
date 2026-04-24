@@ -1,0 +1,30 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_OUTPUT_EXCMD	mixed	/number, pattern, mixed, or combineV2/
+!_TAG_OUTPUT_FILESEP	slash	/slash or backslash/
+!_TAG_OUTPUT_MODE	u-ctags	/u-ctags or e-ctags/
+!_TAG_PATTERN_LENGTH_LIMIT	96	/0 for no limit/
+!_TAG_PROC_CWD	/mnt/d/Nhung/FPGA/FPGA_YK71/	//
+!_TAG_PROGRAM_AUTHOR	Universal Ctags Team	//
+!_TAG_PROGRAM_NAME	Universal Ctags	/Derived from Exuberant Ctags/
+!_TAG_PROGRAM_URL	https://ctags.io/	/official site/
+!_TAG_PROGRAM_VERSION	5.9.0	//
+$(BUILD_DIR)	Makefile	/^$(BUILD_DIR):$/;"	t
+$(SIM_OUT)	Makefile	/^$(SIM_OUT): $(DUT_SRC) $(TB_SRC) | $(BUILD_DIR)$/;"	t
+$(VCD_FILE)	Makefile	/^$(VCD_FILE): sim$/;"	t
+BUILD_DIR	Makefile	/^BUILD_DIR = build$/;"	m
+DUT_SRC	Makefile	/^DUT_SRC   = $(SRC_DIR)\/time_gen.v$/;"	m
+GTKWAVE	Makefile	/^GTKWAVE   = gtkwave$/;"	m
+IVERILOG	Makefile	/^IVERILOG  = iverilog$/;"	m
+IVFLAGS	Makefile	/^IVFLAGS   = -g2012 -Wall$/;"	m
+SIM_DIR	Makefile	/^SIM_DIR   = sim$/;"	m
+SIM_OUT	Makefile	/^SIM_OUT   = $(BUILD_DIR)\/$(SIM_TOP).out$/;"	m
+SIM_TOP	Makefile	/^SIM_TOP   = tb_time_gen$/;"	m
+SRC_DIR	Makefile	/^SRC_DIR   = src$/;"	m
+TB_SRC	Makefile	/^TB_SRC    = $(SIM_DIR)\/$(SIM_TOP).v$/;"	m
+VCD_FILE	Makefile	/^VCD_FILE  = $(SIM_DIR)\/$(SIM_TOP).vcd$/;"	m
+VVP	Makefile	/^VVP       = vvp$/;"	m
+all	Makefile	/^all: sim wave$/;"	t
+clean	Makefile	/^clean:$/;"	t
+sim	Makefile	/^sim: $(SIM_OUT)$/;"	t
+wave	Makefile	/^wave: $(VCD_FILE)$/;"	t

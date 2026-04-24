@@ -1,0 +1,319 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x7AAA773CC7DBBAFA",
+      "device": "xc7z010clg400-1",
+      "gen_directory": "../../../../YK71.gen/sources_1/bd/test_bd",
+      "name": "test_bd",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2024.2.2"
+    },
+    "design_tree": {
+      "time_gen_0": "",
+      "clk_wiz": "",
+      "discriminator_0": "",
+      "sync_0": "",
+      "proc_sys_reset_0": "",
+      "target_sim_0": ""
+    },
+    "ports": {
+      "clk_100MHz": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "FREQ_HZ": {
+            "value": "100000000"
+          }
+        }
+      },
+      "reset_rtl": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "POLARITY": {
+            "value": "ACTIVE_LOW"
+          }
+        }
+      },
+      "r0_YBK_0": {
+        "direction": "O"
+      },
+      "error_0": {
+        "direction": "O",
+        "left": "31",
+        "right": "0"
+      },
+      "overlap1_cnt_0": {
+        "direction": "O",
+        "left": "31",
+        "right": "0"
+      },
+      "overlap2_cnt_0": {
+        "direction": "O",
+        "left": "31",
+        "right": "0"
+      },
+      "pulse_r_cds_0": {
+        "direction": "O"
+      },
+      "pulse_connect_0": {
+        "direction": "O"
+      },
+      "pulse_delay_0": {
+        "direction": "O"
+      },
+      "pulse_sel_0": {
+        "direction": "O"
+      },
+      "r_GM_0": {
+        "direction": "O"
+      },
+      "pulse_show_cen_0": {
+        "direction": "O"
+      },
+      "pulse_r_0": {
+        "direction": "O"
+      },
+      "time_dis_0": {
+        "direction": "O",
+        "left": "31",
+        "right": "0"
+      },
+      "spd_width_0": {
+        "direction": "I",
+        "left": "31",
+        "right": "0"
+      }
+    },
+    "components": {
+      "time_gen_0": {
+        "vlnv": "mta.edu.vn:user:time_gen:1.0",
+        "ip_revision": "4",
+        "xci_name": "test_bd_time_gen_0_0",
+        "xci_path": "ip\\test_bd_time_gen_0_0\\test_bd_time_gen_0_0.xci",
+        "inst_hier_path": "time_gen_0"
+      },
+      "clk_wiz": {
+        "vlnv": "xilinx.com:ip:clk_wiz:6.0",
+        "ip_revision": "15",
+        "xci_name": "test_bd_clk_wiz_0",
+        "xci_path": "ip\\test_bd_clk_wiz_0\\test_bd_clk_wiz_0.xci",
+        "inst_hier_path": "clk_wiz",
+        "parameters": {
+          "CLKOUT1_JITTER": {
+            "value": "101.114"
+          },
+          "CLKOUT1_PHASE_ERROR": {
+            "value": "98.575"
+          },
+          "CLKOUT1_REQUESTED_OUT_FREQ": {
+            "value": "400.0"
+          },
+          "CLKOUT2_JITTER": {
+            "value": "111.164"
+          },
+          "CLKOUT2_PHASE_ERROR": {
+            "value": "114.212"
+          },
+          "CLKOUT2_REQUESTED_OUT_FREQ": {
+            "value": "400.0"
+          },
+          "CLKOUT2_USED": {
+            "value": "false"
+          },
+          "MMCM_CLKFBOUT_MULT_F": {
+            "value": "10.000"
+          },
+          "MMCM_CLKOUT0_DIVIDE_F": {
+            "value": "2.500"
+          },
+          "MMCM_CLKOUT1_DIVIDE": {
+            "value": "1"
+          },
+          "NUM_OUT_CLKS": {
+            "value": "1"
+          },
+          "RESET_PORT": {
+            "value": "resetn"
+          },
+          "RESET_TYPE": {
+            "value": "ACTIVE_LOW"
+          }
+        }
+      },
+      "discriminator_0": {
+        "vlnv": "mta.edu.vn:user:discriminator:1.0",
+        "ip_revision": "2",
+        "xci_name": "test_bd_discriminator_0_0",
+        "xci_path": "ip\\test_bd_discriminator_0_0\\test_bd_discriminator_0_0.xci",
+        "inst_hier_path": "discriminator_0"
+      },
+      "sync_0": {
+        "vlnv": "mta.edu.vn:user:sync:1.0",
+        "ip_revision": "2",
+        "xci_name": "test_bd_sync_0_0",
+        "xci_path": "ip\\test_bd_sync_0_0\\test_bd_sync_0_0.xci",
+        "inst_hier_path": "sync_0"
+      },
+      "proc_sys_reset_0": {
+        "vlnv": "xilinx.com:ip:proc_sys_reset:5.0",
+        "ip_revision": "16",
+        "xci_name": "test_bd_proc_sys_reset_0_0",
+        "xci_path": "ip\\test_bd_proc_sys_reset_0_0\\test_bd_proc_sys_reset_0_0.xci",
+        "inst_hier_path": "proc_sys_reset_0"
+      },
+      "target_sim_0": {
+        "vlnv": "mta.edu.vn:user:target_sim:1.0",
+        "ip_revision": "1",
+        "xci_name": "test_bd_target_sim_0_0",
+        "xci_path": "ip\\test_bd_target_sim_0_0\\test_bd_target_sim_0_0.xci",
+        "inst_hier_path": "target_sim_0"
+      }
+    },
+    "nets": {
+      "clk_100MHz_1": {
+        "ports": [
+          "clk_100MHz",
+          "clk_wiz/clk_in1",
+          "proc_sys_reset_0/slowest_sync_clk",
+          "sync_0/clk",
+          "time_gen_0/clk",
+          "target_sim_0/clk"
+        ]
+      },
+      "clk_wiz_clk_out1": {
+        "ports": [
+          "clk_wiz/clk_out1",
+          "discriminator_0/clk_fast"
+        ]
+      },
+      "clk_wiz_locked": {
+        "ports": [
+          "clk_wiz/locked",
+          "proc_sys_reset_0/dcm_locked"
+        ]
+      },
+      "discriminator_0_error": {
+        "ports": [
+          "discriminator_0/error",
+          "error_0"
+        ]
+      },
+      "discriminator_0_overlap1_cnt": {
+        "ports": [
+          "discriminator_0/overlap1_cnt",
+          "overlap1_cnt_0"
+        ]
+      },
+      "discriminator_0_overlap2_cnt": {
+        "ports": [
+          "discriminator_0/overlap2_cnt",
+          "overlap2_cnt_0"
+        ]
+      },
+      "proc_sys_reset_0_peripheral_aresetn": {
+        "ports": [
+          "proc_sys_reset_0/peripheral_aresetn",
+          "discriminator_0/rst_n",
+          "sync_0/rst_n",
+          "target_sim_0/rst_n",
+          "time_gen_0/rst_n"
+        ]
+      },
+      "reset_rtl_1": {
+        "ports": [
+          "reset_rtl",
+          "clk_wiz/resetn",
+          "proc_sys_reset_0/ext_reset_in"
+        ]
+      },
+      "spd_width_0_1": {
+        "ports": [
+          "spd_width_0",
+          "time_gen_0/spd_width"
+        ]
+      },
+      "sync_0_r0_YB": {
+        "ports": [
+          "sync_0/r0_YB",
+          "target_sim_0/r0_YB",
+          "time_gen_0/r0_YB"
+        ]
+      },
+      "target_sim_0_pulse_target_sim": {
+        "ports": [
+          "target_sim_0/pulse_target_sim",
+          "discriminator_0/pulse_target",
+          "time_gen_0/pulse_target"
+        ]
+      },
+      "time_gen_0_pulse_connect": {
+        "ports": [
+          "time_gen_0/pulse_connect",
+          "pulse_connect_0"
+        ]
+      },
+      "time_gen_0_pulse_delay": {
+        "ports": [
+          "time_gen_0/pulse_delay",
+          "pulse_delay_0"
+        ]
+      },
+      "time_gen_0_pulse_r": {
+        "ports": [
+          "time_gen_0/pulse_r",
+          "pulse_r_0"
+        ]
+      },
+      "time_gen_0_pulse_r_cds": {
+        "ports": [
+          "time_gen_0/pulse_r_cds",
+          "pulse_r_cds_0"
+        ]
+      },
+      "time_gen_0_pulse_sel": {
+        "ports": [
+          "time_gen_0/pulse_sel",
+          "pulse_sel_0"
+        ]
+      },
+      "time_gen_0_pulse_show_cen": {
+        "ports": [
+          "time_gen_0/pulse_show_cen",
+          "pulse_show_cen_0"
+        ]
+      },
+      "time_gen_0_r0_YBK": {
+        "ports": [
+          "time_gen_0/r0_YBK",
+          "r0_YBK_0"
+        ]
+      },
+      "time_gen_0_r_GM": {
+        "ports": [
+          "time_gen_0/r_GM",
+          "r_GM_0"
+        ]
+      },
+      "time_gen_0_strobe_1": {
+        "ports": [
+          "time_gen_0/strobe_1",
+          "discriminator_0/strobe_1"
+        ]
+      },
+      "time_gen_0_strobe_2": {
+        "ports": [
+          "time_gen_0/strobe_2",
+          "discriminator_0/strobe_2"
+        ]
+      },
+      "time_gen_0_time_dis": {
+        "ports": [
+          "time_gen_0/time_dis",
+          "time_dis_0"
+        ]
+      }
+    }
+  }
+}

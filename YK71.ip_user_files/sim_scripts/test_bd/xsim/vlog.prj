@@ -1,0 +1,17 @@
+verilog xil_defaultlib --include "../../../../YK71.gen/sources_1/bd/test_bd/ipshared/3cbc" \
+"../../../bd/test_bd/ipshared/adef/src/time_gen.v" \
+"../../../bd/test_bd/ip/test_bd_time_gen_0_0/sim/test_bd_time_gen_0_0.v" \
+"../../../bd/test_bd/ip/test_bd_clk_wiz_0/test_bd_clk_wiz_0_clk_wiz.v" \
+"../../../bd/test_bd/ip/test_bd_clk_wiz_0/test_bd_clk_wiz_0.v" \
+"../../../bd/test_bd/ipshared/b3fb/src/discriminator.v" \
+"../../../bd/test_bd/ip/test_bd_discriminator_0_0/sim/test_bd_discriminator_0_0.v" \
+"../../../bd/test_bd/ipshared/b8f5/src/sync.v" \
+"../../../bd/test_bd/ip/test_bd_sync_0_0/sim/test_bd_sync_0_0.v" \
+"../../../bd/test_bd/ipshared/8ec4/src/target_sim.v" \
+"../../../bd/test_bd/ip/test_bd_target_sim_0_0/sim/test_bd_target_sim_0_0.v" \
+"../../../bd/test_bd/sim/test_bd.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
